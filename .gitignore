@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- Flask Instance / Config ----
+instance/
+*.db
+*.sqlite3
+*.sqlite
+
+# ---- Environment Variables ----
+.env
+.env.*
+*.env
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- System / OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Pytest / Coverage ----
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+
+# ---- Migrations (optional, if using Flask-Migrate/Alembic) ----
+migrations/
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg-info/
